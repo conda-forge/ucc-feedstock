@@ -89,6 +89,8 @@ about:
 
 extra:
   recipe-maintainers:
+    - cryos
+    - gforsyth
     - marcinz
     - m3vaz
     - leofang
