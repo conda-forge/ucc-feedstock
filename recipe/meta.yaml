@@ -1,4 +1,4 @@
-{% set version = "1.9.0" %}
+{% set version = "1.10.0" %}
 
 package:
   name: ucc
@@ -6,11 +6,11 @@ package:
 
 source:
   url: https://github.com/openucx/ucc/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 88f9d6049f80b7215cc21e2c1be04bab8bf5cc8aac39fa42d1927995b0f8fb4a
+  sha256: 430f3e747bd8da20fe42aae3e3399842ff4e121fe17bfbfc4d2fa280f2e6c524
 
 build:
   skip: true  # [(not linux) or cuda_compiler_version in (undefined, "None")]
-  number: 2
+  number: 0
   run_exports:
     - {{ pin_subpackage("ucc") }}
   missing_dso_whitelist:
